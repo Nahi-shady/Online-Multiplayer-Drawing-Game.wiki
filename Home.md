@@ -40,6 +40,9 @@ Welcome to the Online-Multiplayer-Drawing-Game wiki!
 # Architecture
 
 > /multiplayer-drawing-game
+
 > |-- /backend
+
 > |-- /frontend
+
 > |-- .gitignore
