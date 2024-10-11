@@ -2,7 +2,7 @@ Welcome to the Online-Multiplayer-Drawing-Game wiki!
 
 # Project Goal
 
-* Build a public, multiplayer drawing game where one player draws a word, and other players try to guess the word. It will include real-time drawing, guessing, scoring, and chat, with user accounts and leaderboards.
+* Multiplayer drawing game where one player draws a word, and other players try to guess the word. It will include real-time drawing, guessing, scoring, and chat, with user accounts and leaderboards.
 
 # User Stories
 
@@ -27,14 +27,14 @@ Welcome to the Online-Multiplayer-Drawing-Game wiki!
 > > * **API**: Django REST Framework for the API
 > > * **Real-Time**: Django Channels for WebSockets
 > > * **Auth**: Django's default auth system or JWT-based authentication
-> > * **Database**: PostgreSQL (or SQLite for development)
+> > * **Database**: PostgreSQL
 > > * **Testing**: Pytest for backend tests
 > ## Frontend (React):
-> > **Language**: JavaScript (TypeScript if you’re feeling spicy)
+> > **Language**: JavaScript
 > > **Framework**: React
 > > **State Management**: React’s built-in Context API or Redux (if the app gets bigger)
 > > ** Real-Time**: WebSockets API for real-time communication
-> > **Styling**: Tailwind CSS (for simplicity) or Styled Components
+> > **Styling**: Tailwind CSS
 > > **Testing**: Jest for frontend tests
 
 # Architecture
